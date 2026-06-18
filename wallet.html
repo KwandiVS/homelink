@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wallet | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>HomeLink Wallet</h1>
+
+    <p>
+        Manage cash, rewards, savings and automated payments.
+    </p>
+
+</section>
+
+<section class="wallet-overview">
+
+    <div class="wallet-card">
+        <h3>Cash Wallet</h3>
+        <h2>E 4,250.00</h2>
+        <p>Available Funds</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Reward Points</h3>
+        <h2>8,750</h2>
+        <p>Available Points</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Rent Reserve</h3>
+        <h2>E 7,500</h2>
+        <p>3 Months Protected</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Auto Payments</h3>
+        <h2>4</h2>
+        <p>Active Rules</p>
+    </div>
+
+</section>
+
+<section class="wallet-actions">
+
+    <h2>Wallet Actions</h2>
+
+    <div class="action-grid">
+
+        <button onclick="walletAction('Deposit via Mobile Money initiated.')">
+            Mobile Money Deposit
+        </button>
+
+        <button onclick="walletAction('Debit card deposit initiated.')">
+            Card Deposit
+        </button>
+
+        <button onclick="walletAction('Rent reserve updated.')">
+            Add To Rent Reserve
+        </button>
+
+        <button onclick="walletAction('Points converted successfully.')">
+            Convert Points
+        </button>
+
+        <button onclick="walletAction('Automatic payment configured.')">
+            Auto Pay Setup
+        </button>
+
+        <button onclick="walletAction('Savings goal created.')">
+            New Savings Goal
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Automatic Payments</h2>
+
+        <table>
+
+            <tr>
+                <th>Payment</th>
+                <th>Frequency</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>Rent</td>
+                <td>Monthly</td>
+                <td>E2,500</td>
+            </tr>
+
+            <tr>
+                <td>Municipality Rates</td>
+                <td>Monthly</td>
+                <td>E650</td>
+            </tr>
+
+            <tr>
+                <td>Water Bill</td>
+                <td>Monthly</td>
+                <td>E310</td>
+            </tr>
+
+            <tr>
+                <td>Electricity</td>
+                <td>Monthly</td>
+                <td>E400</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Rent Reserve Protection</h2>
+
+        <p>
+            Funds reserved for future rental obligations.
+        </p>
+
+        <br>
+
+        <table>
+
+            <tr>
+                <th>Month</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>July</td>
+                <td>Funded</td>
+            </tr>
+
+            <tr>
+                <td>August</td>
+                <td>Funded</td>
+            </tr>
+
+            <tr>
+                <td>September</td>
+                <td>Funded</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Transaction History</h2>
+
+        <table>
+
+            <tr>
+                <th>Description</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>Rent Payment</td>
+                <td>- E2,500</td>
+            </tr>
+
+            <tr>
+                <td>Municipality Rates</td>
+                <td>- E650</td>
+            </tr>
+
+            <tr>
+                <td>Mobile Money Deposit</td>
+                <td>+ E3,000</td>
+            </tr>
+
+            <tr>
+                <td>Points Redemption</td>
+                <td>+ E150</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Savings Goals</h2>
+
+        <div class="goal-card">
+
+            <h3>Home Deposit</h3>
+
+            <div class="progress-bar">
+                <div class="goal-fill goal-one"></div>
+            </div>
+
+            <p>E60,000 of E100,000</p>
+
+        </div>
+
+        <br>
+
+        <div class="goal-card">
+
+            <h3>Holiday Fund</h3>
+
+            <div class="progress-bar">
+                <div class="goal-fill goal-two"></div>
+            </div>
+
+            <p>E9,000 of E15,000</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Points Conversion Calculator</h2>
+
+    <br>
+
+    <input
+        type="number"
+        id="pointsInput"
+        value="1000"
+        placeholder="Enter Points"
+        class="calculator-input"
+    >
+
+    <button
+        onclick="convertPoints()"
+        class="calculator-button"
+    >
+        Convert To Cash
+    </button>
+
+    <h3 id="conversionResult">
+        Cash Value: E100
+    </h3>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

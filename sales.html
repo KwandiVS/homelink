@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Property Sales | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Properties For Sale</h1>
+
+    <p>
+        Residential, Commercial and Investment Opportunities
+    </p>
+
+</section>
+
+<section class="sales-filter">
+
+    <select>
+        <option>Property Type</option>
+        <option>Residential</option>
+        <option>Commercial</option>
+        <option>Industrial</option>
+    </select>
+
+    <select>
+        <option>Location</option>
+        <option>Manzini</option>
+        <option>Mbabane</option>
+        <option>Ezulwini</option>
+        <option>Matsapha</option>
+    </select>
+
+    <select>
+        <option>Budget</option>
+        <option>Under E500,000</option>
+        <option>E500,000 - E1M</option>
+        <option>E1M - E5M</option>
+        <option>E5M+</option>
+    </select>
+
+    <button onclick="showMessage('Property search completed')">
+        Search
+    </button>
+
+</section>
+
+<section class="featured-banner">
+
+    <h2>Featured Investment Opportunities</h2>
+
+    <p>
+        High-growth residential and commercial developments.
+    </p>
+
+</section>
+
+<section class="property-grid">
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/700/400?11">
+
+        <div class="property-content">
+
+            <h3>Luxury Family Home</h3>
+
+            <p>Mbabane • 5 Bedrooms</p>
+
+            <h2>E2,850,000</h2>
+
+            <span class="tag">Residential</span>
+
+            <div class="property-buttons">
+                <button onclick="requestViewing()">
+                    Request Viewing
+                </button>
+                <button onclick="compareProperty()">
+                    Compare
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/700/400?12">
+
+        <div class="property-content">
+
+            <h3>Commercial Office Block</h3>
+
+            <p>Manzini CBD</p>
+
+            <h2>E12,500,000</h2>
+
+            <span class="tag">Commercial</span>
+
+            <div class="property-buttons">
+                <button onclick="requestViewing()">
+                    Request Viewing
+                </button>
+                <button onclick="compareProperty()">
+                    Compare
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/700/400?13">
+
+        <div class="property-content">
+
+            <h3>Townhouse Development</h3>
+
+            <p>Ezulwini Valley</p>
+
+            <h2>E1,200,000</h2>
+
+            <span class="tag">Investment</span>
+
+            <div class="property-buttons">
+                <button onclick="requestViewing()">
+                    Request Viewing
+                </button>
+                <button onclick="compareProperty()">
+                    Compare
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/700/400?14">
+
+        <div class="property-content">
+
+            <h3>Industrial Facility</h3>
+
+            <p>Matsapha Industrial Area</p>
+
+            <h2>E22,000,000</h2>
+
+            <span class="tag">Industrial</span>
+
+            <div class="property-buttons">
+                <button onclick="requestViewing()">
+                    Request Viewing
+                </button>
+                <button onclick="compareProperty()">
+                    Compare
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="mortgage-section">
+
+    <h2>Mortgage Estimator</h2>
+
+    <div class="mortgage-card">
+
+        <div class="mortgage-row">
+            <label>Property Price</label>
+            <input id="propertyPrice" type="number" value="1200000">
+        </div>
+
+        <div class="mortgage-row">
+            <label>Deposit</label>
+            <input id="depositAmount" type="number" value="120000">
+        </div>
+
+        <button onclick="calculateMortgage()">
+            Calculate Estimate
+        </button>
+
+        <h3 id="mortgageResult">
+            Estimated Monthly Payment: E9,000
+        </h3>
+
+    </div>
+
+</section>
+
+<section class="investment-insights">
+
+    <h2>Investment Analytics</h2>
+
+    <div class="impact-grid">
+
+        <div>
+            <h3>12%</h3>
+            <p>Average Annual Growth</p>
+        </div>
+
+        <div>
+            <h3>E4.8B</h3>
+            <p>Property Market Value</p>
+        </div>
+
+        <div>
+            <h3>7,200+</h3>
+            <p>Transactions Recorded</p>
+        </div>
+
+        <div>
+            <h3>92%</h3>
+            <p>Verified Listings</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="landlord-showcase">
+
+    <h2>Featured Property Agency</h2>
+
+    <div class="landlord-card">
+
+        <h3>Kingdom Realty Group</h3>
+
+        <p>★★★★★ Verified Agency</p>
+
+        <p>Properties Managed: 180</p>
+
+        <p>Average Sale Completion: 34 Days</p>
+
+        <p>Commercial & Residential Specialists</p>
+
+    </div>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

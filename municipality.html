@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Municipality Services | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Municipality Services</h1>
+
+    <p>
+        Pay rates, manage utilities, receive announcements and submit service requests.
+    </p>
+
+</section>
+
+<section class="wallet-overview">
+
+    <div class="wallet-card">
+        <h3>Rates Balance</h3>
+        <h2>E650</h2>
+        <p>Due 05 July 2026</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Water Account</h3>
+        <h2>E310</h2>
+        <p>Current Month</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Refuse Collection</h3>
+        <h2>E85</h2>
+        <p>Monthly Charge</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Reward Points</h3>
+        <h2>50</h2>
+        <p>Earned Per Payment</p>
+    </div>
+
+</section>
+
+<section class="quick-actions">
+
+    <h2>Municipal Actions</h2>
+
+    <div class="action-grid">
+
+        <button onclick="municipalityAction('Rates payment processed.')">
+            Pay Rates
+        </button>
+
+        <button onclick="municipalityAction('Water bill paid.')">
+            Pay Water Bill
+        </button>
+
+        <button onclick="municipalityAction('Refuse collection fee paid.')">
+            Pay Refuse Fee
+        </button>
+
+        <button onclick="municipalityAction('Receipt downloaded.')">
+            Download Receipt
+        </button>
+
+        <button onclick="municipalityAction('Statement generated.')">
+            View Statement
+        </button>
+
+        <button onclick="municipalityAction('Service request opened.')">
+            Submit Request
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Current Municipal Charges</h2>
+
+        <table>
+
+            <tr>
+                <th>Service</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>Property Rates</td>
+                <td>E650</td>
+            </tr>
+
+            <tr>
+                <td>Water</td>
+                <td>E310</td>
+            </tr>
+
+            <tr>
+                <td>Refuse Collection</td>
+                <td>E85</td>
+            </tr>
+
+            <tr>
+                <td>Environmental Levy</td>
+                <td>E35</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Municipal Announcements</h2>
+
+        <ul class="notification-list">
+
+            <li>
+                Road maintenance scheduled for next week.
+            </li>
+
+            <li>
+                Water infrastructure upgrades in progress.
+            </li>
+
+            <li>
+                New digital payment incentives available.
+            </li>
+
+            <li>
+                Public consultation meeting this month.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Report Community Issue</h2>
+
+    <div class="issue-form">
+
+        <select id="issueType">
+
+            <option>Street Light Fault</option>
+            <option>Pothole</option>
+            <option>Water Leak</option>
+            <option>Illegal Dumping</option>
+            <option>Sewer Issue</option>
+
+        </select>
+
+        <textarea
+            id="issueDescription"
+            placeholder="Describe the issue..."
+        ></textarea>
+
+        <button onclick="submitIssue()">
+            Submit Report
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Service Request Tracking</h2>
+
+    <table>
+
+        <tr>
+            <th>Reference</th>
+            <th>Issue</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>REQ-1001</td>
+            <td>Pothole Repair</td>
+            <td>Scheduled</td>
+        </tr>
+
+        <tr>
+            <td>REQ-1002</td>
+            <td>Water Leak</td>
+            <td>In Progress</td>
+        </tr>
+
+        <tr>
+            <td>REQ-1003</td>
+            <td>Street Light</td>
+            <td>Completed</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Digital Government Impact</h2>
+
+    <div class="impact-grid">
+
+        <div>
+            <h3>92%</h3>
+            <p>Collection Efficiency</p>
+        </div>
+
+        <div>
+            <h3>65%</h3>
+            <p>Reduced Queue Times</p>
+        </div>
+
+        <div>
+            <h3>42,000+</h3>
+            <p>Digital Payments</p>
+        </div>
+
+        <div>
+            <h3>E18M</h3>
+            <p>Annual Revenue Processed</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

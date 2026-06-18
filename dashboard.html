@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HomeLink Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        HomeLink
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="dashboard-header">
+
+    <div>
+        <h1>Welcome Back, Lwandle</h1>
+        <p>Tenant Account • Manzini</p>
+    </div>
+
+    <div>
+
+        <label>Switch Role</label>
+
+        <select id="roleSelector">
+            <option>Tenant</option>
+            <option>Landlord</option>
+            <option>Homeowner</option>
+            <option>Hotel Manager</option>
+        </select>
+
+    </div>
+
+</section>
+
+<section class="wallet-overview">
+
+    <div class="wallet-card">
+
+        <h3>Cash Wallet</h3>
+
+        <h2>E 4,250.00</h2>
+
+        <p>Available Balance</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Reward Points</h3>
+
+        <h2>8,750</h2>
+
+        <p>Available Points</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Saved Rent Fund</h3>
+
+        <h2>E 7,500</h2>
+
+        <p>3 Months Reserved</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Credit Rating</h3>
+
+        <h2>Gold</h2>
+
+        <p>Excellent Standing</p>
+
+    </div>
+
+</section>
+
+<section class="quick-actions">
+
+    <h2>Quick Actions</h2>
+
+    <div class="action-grid">
+
+        <button onclick="showMessage('Rent payment processed successfully.')">
+            Pay Rent
+        </button>
+
+        <button onclick="showMessage('Municipality payment processed.')">
+            Pay Rates
+        </button>
+
+        <button onclick="showMessage('Maintenance request submitted.')">
+            Report Maintenance
+        </button>
+
+        <button onclick="showMessage('Hotel booking page opened.')">
+            Book Accommodation
+        </button>
+
+        <button onclick="showMessage('Rewards store opened.')">
+            Redeem Rewards
+        </button>
+
+        <button onclick="showMessage('Automatic payments configured.')">
+            Configure Auto-Pay
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Upcoming Payments</h2>
+
+        <table>
+
+            <tr>
+                <th>Type</th>
+                <th>Date</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>Rent</td>
+                <td>01 July 2026</td>
+                <td>E 2,500</td>
+            </tr>
+
+            <tr>
+                <td>Municipality Rates</td>
+                <td>05 July 2026</td>
+                <td>E 650</td>
+            </tr>
+
+            <tr>
+                <td>Water Bill</td>
+                <td>08 July 2026</td>
+                <td>E 310</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Landlord Announcements</h2>
+
+        <ul class="notification-list">
+
+            <li>
+                Water supply maintenance on Saturday.
+            </li>
+
+            <li>
+                New parking regulations effective next month.
+            </li>
+
+            <li>
+                Security gate repairs scheduled for Friday.
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Recent Transactions</h2>
+
+        <table>
+
+            <tr>
+                <th>Description</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>Rent Payment</td>
+                <td>- E 2,500</td>
+            </tr>
+
+            <tr>
+                <td>Reward Points Redeemed</td>
+                <td>+ E 150</td>
+            </tr>
+
+            <tr>
+                <td>Electricity Purchase</td>
+                <td>- E 400</td>
+            </tr>
+
+            <tr>
+                <td>Hotel Booking Reward</td>
+                <td>+ 300 Points</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Rewards Progress</h2>
+
+        <div class="progress-bar">
+
+            <div class="progress-fill"></div>
+
+        </div>
+
+        <p>
+            8,750 / 10,000 points required for Platinum Membership.
+        </p>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>National Impact Snapshot</h2>
+
+    <div class="impact-grid">
+
+        <div>
+            <h3>15,428</h3>
+            <p>Properties Listed</p>
+        </div>
+
+        <div>
+            <h3>45,881</h3>
+            <p>Active Users</p>
+        </div>
+
+        <div>
+            <h3>E 95 Million</h3>
+            <p>Annual Transaction Value</p>
+        </div>
+
+        <div>
+            <h3>132</h3>
+            <p>Tourism Partners</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div id="messageBox" class="message-box">
+    Action completed.
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

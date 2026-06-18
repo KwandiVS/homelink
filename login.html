@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HomeLink Login</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body class="login-body">
+
+<div class="login-container">
+
+    <div class="login-left">
+
+        <h1>HomeLink</h1>
+
+        <p>
+            One Platform For Housing, Property,
+            Municipal Services, Payments and Tourism.
+        </p>
+
+        <div class="login-stats">
+
+            <div>
+                <h3>45,881</h3>
+                <p>Users</p>
+            </div>
+
+            <div>
+                <h3>15,428</h3>
+                <p>Properties</p>
+            </div>
+
+            <div>
+                <h3>132</h3>
+                <p>Tourism Partners</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="login-right">
+
+        <h2>Welcome Back</h2>
+
+        <input
+            type="email"
+            placeholder="Email Address"
+        >
+
+        <input
+            type="password"
+            placeholder="Password"
+        >
+
+        <select id="primaryRole">
+
+            <option>Tenant</option>
+
+            <option>Landlord</option>
+
+            <option>Homeowner</option>
+
+            <option>Property Agent</option>
+
+            <option>Municipality Officer</option>
+
+            <option>Hotel Manager</option>
+
+        </select>
+
+        <button onclick="loginDemo()">
+            Sign In
+        </button>
+
+        <div class="demo-accounts">
+
+            <h4>Demo Accounts</h4>
+
+            <button onclick="loadDemoRole('Tenant')">
+                Tenant
+            </button>
+
+            <button onclick="loadDemoRole('Landlord')">
+                Landlord
+            </button>
+
+            <button onclick="loadDemoRole('Municipality Officer')">
+                Municipality
+            </button>
+
+            <button onclick="loadDemoRole('Hotel Manager')">
+                Hotel
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Landlord Portal | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Landlord Management Portal</h1>
+
+    <p>
+        Manage properties, tenants, rent collection and maintenance from one dashboard.
+    </p>
+
+</section>
+
+<section class="wallet-overview">
+
+    <div class="wallet-card">
+        <h3>Properties</h3>
+        <h2>42</h2>
+        <p>Active Units</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Occupancy</h3>
+        <h2>96%</h2>
+        <p>Current Rate</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Monthly Revenue</h3>
+        <h2>E148,500</h2>
+        <p>Collected</p>
+    </div>
+
+    <div class="wallet-card">
+        <h3>Outstanding</h3>
+        <h2>E8,700</h2>
+        <p>Pending Rent</p>
+    </div>
+
+</section>
+
+<section class="quick-actions">
+
+    <h2>Property Management</h2>
+
+    <div class="action-grid">
+
+        <button onclick="landlordAction('Property added.')">
+            Add Property
+        </button>
+
+        <button onclick="landlordAction('Property updated.')">
+            Edit Property
+        </button>
+
+        <button onclick="landlordAction('Photos uploaded.')">
+            Upload Photos
+        </button>
+
+        <button onclick="landlordAction('Tenant invited.')">
+            Add Tenant
+        </button>
+
+        <button onclick="landlordAction('Announcement sent.')">
+            Send Notice
+        </button>
+
+        <button onclick="landlordAction('Maintenance board opened.')">
+            Maintenance
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-grid">
+
+    <div class="dashboard-panel">
+
+        <h2>Property Portfolio</h2>
+
+        <table>
+
+            <tr>
+                <th>Property</th>
+                <th>Units</th>
+                <th>Occupancy</th>
+            </tr>
+
+            <tr>
+                <td>Manzini Apartments</td>
+                <td>18</td>
+                <td>100%</td>
+            </tr>
+
+            <tr>
+                <td>Ezulwini Villas</td>
+                <td>12</td>
+                <td>92%</td>
+            </tr>
+
+            <tr>
+                <td>Mbabane Heights</td>
+                <td>12</td>
+                <td>96%</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="dashboard-panel">
+
+        <h2>Rent Collection Status</h2>
+
+        <table>
+
+            <tr>
+                <th>Status</th>
+                <th>Tenants</th>
+            </tr>
+
+            <tr>
+                <td>Paid</td>
+                <td>37</td>
+            </tr>
+
+            <tr>
+                <td>Grace Period</td>
+                <td>3</td>
+            </tr>
+
+            <tr>
+                <td>Overdue</td>
+                <td>2</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Tenant Directory</h2>
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <th>Unit</th>
+            <th>Status</th>
+            <th>Rent</th>
+        </tr>
+
+        <tr>
+            <td>Thabo Dlamini</td>
+            <td>A12</td>
+            <td>Paid</td>
+            <td>E2,500</td>
+        </tr>
+
+        <tr>
+            <td>Sipho Maseko</td>
+            <td>B04</td>
+            <td>Grace Period</td>
+            <td>E2,800</td>
+        </tr>
+
+        <tr>
+            <td>Nokuthula Simelane</td>
+            <td>C07</td>
+            <td>Paid</td>
+            <td>E3,200</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Rent Rules Configuration</h2>
+
+    <div class="rules-grid">
+
+        <div class="rule-card">
+
+            <h3>Rent Due Date</h3>
+
+            <input type="date">
+
+        </div>
+
+        <div class="rule-card">
+
+            <h3>Grace Period</h3>
+
+            <select>
+                <option>3 Days</option>
+                <option>5 Days</option>
+                <option>7 Days</option>
+                <option>10 Days</option>
+            </select>
+
+        </div>
+
+        <div class="rule-card">
+
+            <h3>Grace Uses Per Year</h3>
+
+            <select>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Maintenance Requests</h2>
+
+    <table>
+
+        <tr>
+            <th>Unit</th>
+            <th>Issue</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>A12</td>
+            <td>Water Leak</td>
+            <td>Assigned</td>
+        </tr>
+
+        <tr>
+            <td>B04</td>
+            <td>Electrical Fault</td>
+            <td>Scheduled</td>
+        </tr>
+
+        <tr>
+            <td>C07</td>
+            <td>Door Repair</td>
+            <td>Completed</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Send Announcement</h2>
+
+    <textarea
+        id="announcementText"
+        placeholder="Enter announcement..."
+    ></textarea>
+
+    <br><br>
+
+    <button onclick="sendAnnouncement()">
+        Send To All Tenants
+    </button>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

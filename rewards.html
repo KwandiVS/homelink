@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rewards | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>HomeLink Rewards</h1>
+
+    <p>
+        Earn points through everyday transactions and redeem exclusive benefits.
+    </p>
+
+</section>
+
+<section class="membership-section">
+
+    <div class="membership-card silver">
+
+        <h3>Silver</h3>
+
+        <h2>0 - 4,999 Points</h2>
+
+        <p>Basic Rewards Access</p>
+
+    </div>
+
+    <div class="membership-card gold">
+
+        <h3>Gold</h3>
+
+        <h2>5,000 - 9,999 Points</h2>
+
+        <p>Bonus Rewards & Discounts</p>
+
+    </div>
+
+    <div class="membership-card platinum">
+
+        <h3>Platinum</h3>
+
+        <h2>10,000+ Points</h2>
+
+        <p>Premium Benefits</p>
+
+    </div>
+
+</section>
+
+<section class="wallet-overview">
+
+    <div class="wallet-card">
+
+        <h3>Current Tier</h3>
+
+        <h2>Gold</h2>
+
+        <p>Member Status</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Available Points</h3>
+
+        <h2>8,750</h2>
+
+        <p>Ready To Redeem</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Lifetime Points</h3>
+
+        <h2>26,400</h2>
+
+        <p>Total Earned</p>
+
+    </div>
+
+    <div class="wallet-card">
+
+        <h3>Next Tier</h3>
+
+        <h2>1,250</h2>
+
+        <p>Points To Platinum</p>
+
+    </div>
+
+</section>
+
+<section class="rewards-grid">
+
+    <div class="reward-card">
+
+        <h3>Rent Discount</h3>
+
+        <p>Receive E250 off your next rent payment.</p>
+
+        <h2>2,500 Points</h2>
+
+        <button onclick="redeemReward('Rent Discount Reward Claimed')">
+            Redeem
+        </button>
+
+    </div>
+
+    <div class="reward-card">
+
+        <h3>Weekend Getaway</h3>
+
+        <p>2 Nights At A Partner Guest House.</p>
+
+        <h2>5,000 Points</h2>
+
+        <button onclick="redeemReward('Weekend Getaway Claimed')">
+            Redeem
+        </button>
+
+    </div>
+
+    <div class="reward-card">
+
+        <h3>Electricity Voucher</h3>
+
+        <p>Prepaid electricity credit.</p>
+
+        <h2>1,500 Points</h2>
+
+        <button onclick="redeemReward('Electricity Voucher Claimed')">
+            Redeem
+        </button>
+
+    </div>
+
+    <div class="reward-card">
+
+        <h3>Water Bill Credit</h3>
+
+        <p>Reduce your next utility bill.</p>
+
+        <h2>1,200 Points</h2>
+
+        <button onclick="redeemReward('Water Credit Claimed')">
+            Redeem
+        </button>
+
+    </div>
+
+    <div class="reward-card">
+
+        <h3>Airtime Bundle</h3>
+
+        <p>Mobile airtime voucher.</p>
+
+        <h2>800 Points</h2>
+
+        <button onclick="redeemReward('Airtime Bundle Claimed')">
+            Redeem
+        </button>
+
+    </div>
+
+    <div class="reward-card">
+
+        <h3>Cash Redemption</h3>
+
+        <p>Convert rewards into wallet cash.</p>
+
+        <h2>1,000 Points</h2>
+
+        <button onclick="redeemReward('Cash Redemption Processed')">
+            Redeem
+        </button>
+
+    </div>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Points Earning Opportunities</h2>
+
+    <table>
+
+        <tr>
+            <th>Activity</th>
+            <th>Points Earned</th>
+        </tr>
+
+        <tr>
+            <td>Rent Payment</td>
+            <td>150</td>
+        </tr>
+
+        <tr>
+            <td>Municipality Payment</td>
+            <td>50</td>
+        </tr>
+
+        <tr>
+            <td>Electricity Purchase</td>
+            <td>35</td>
+        </tr>
+
+        <tr>
+            <td>Hotel Booking</td>
+            <td>250</td>
+        </tr>
+
+        <tr>
+            <td>Premium Membership</td>
+            <td>500 Monthly</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="dashboard-panel">
+
+    <h2>Platinum Progress</h2>
+
+    <div class="progress-bar">
+        <div class="platinum-progress"></div>
+    </div>
+
+    <p>
+        8,750 / 10,000 Points
+    </p>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

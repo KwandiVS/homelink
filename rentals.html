@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rental Marketplace | HomeLink</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">HomeLink</div>
+
+    <ul class="nav-links">
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="rentals.html">Rentals</a></li>
+        <li><a href="sales.html">Properties</a></li>
+        <li><a href="wallet.html">Wallet</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="municipality.html">Municipality</a></li>
+        <li><a href="accommodation.html">Accommodation</a></li>
+    </ul>
+
+</nav>
+
+<section class="page-header">
+
+    <h1>Find Your Next Home</h1>
+
+    <p>
+        Search verified rental properties across Eswatini.
+    </p>
+
+</section>
+
+<section class="search-section">
+
+    <input type="text" placeholder="Area">
+
+    <select>
+        <option>Any Price</option>
+        <option>E1,000 - E2,500</option>
+        <option>E2,500 - E5,000</option>
+        <option>E5,000+</option>
+    </select>
+
+    <select>
+        <option>Bedrooms</option>
+        <option>1 Bedroom</option>
+        <option>2 Bedrooms</option>
+        <option>3 Bedrooms</option>
+        <option>4+ Bedrooms</option>
+    </select>
+
+    <button onclick="showMessage('Search completed')">
+        Search
+    </button>
+
+</section>
+
+<section class="featured-banner">
+
+    <h2>Featured This Month</h2>
+
+    <p>
+        Earn double reward points on qualifying rentals.
+    </p>
+
+</section>
+
+<section class="property-grid">
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/600/400?1">
+
+        <div class="property-content">
+
+            <h3>Modern Apartment</h3>
+
+            <p>Manzini • 2 Bedrooms • 1 Bath</p>
+
+            <h2>E2,500 / month</h2>
+
+            <span class="tag">Auto-Pay Eligible</span>
+
+            <div class="property-buttons">
+
+                <button onclick="applyRental()">
+                    Apply
+                </button>
+
+                <button onclick="viewProperty()">
+                    View
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/600/400?2">
+
+        <div class="property-content">
+
+            <h3>Family Home</h3>
+
+            <p>Mbabane • 3 Bedrooms • 2 Bath</p>
+
+            <h2>E4,200 / month</h2>
+
+            <span class="tag">Rent Saver Enabled</span>
+
+            <div class="property-buttons">
+
+                <button onclick="applyRental()">
+                    Apply
+                </button>
+
+                <button onclick="viewProperty()">
+                    View
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/600/400?3">
+
+        <div class="property-content">
+
+            <h3>Executive Townhouse</h3>
+
+            <p>Ezulwini • 4 Bedrooms</p>
+
+            <h2>E8,500 / month</h2>
+
+            <span class="tag">Verified Landlord</span>
+
+            <div class="property-buttons">
+
+                <button onclick="applyRental()">
+                    Apply
+                </button>
+
+                <button onclick="viewProperty()">
+                    View
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="property-card">
+
+        <img src="https://picsum.photos/600/400?4">
+
+        <div class="property-content">
+
+            <h3>Student Accommodation</h3>
+
+            <p>Kwaluseni • Shared Housing</p>
+
+            <h2>E1,450 / month</h2>
+
+            <span class="tag">Points Bonus</span>
+
+            <div class="property-buttons">
+
+                <button onclick="applyRental()">
+                    Apply
+                </button>
+
+                <button onclick="viewProperty()">
+                    View
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="landlord-showcase">
+
+    <h2>Verified Landlord Profile</h2>
+
+    <div class="landlord-card">
+
+        <h3>Simelane Property Group</h3>
+
+        <p>Rating: ★★★★★</p>
+
+        <p>Properties Managed: 42</p>
+
+        <p>Average Response Time: 3 Hours</p>
+
+        <p>Grace Period Policy: 5 Days</p>
+
+    </div>
+
+</section>
+
+<section class="rental-benefits">
+
+    <h2>HomeLink Rental Benefits</h2>
+
+    <div class="benefit-grid">
+
+        <div class="benefit-card">
+            Auto Rent Payments
+        </div>
+
+        <div class="benefit-card">
+            Saved Rent Fund
+        </div>
+
+        <div class="benefit-card">
+            Grace Period Requests
+        </div>
+
+        <div class="benefit-card">
+            Maintenance Tracking
+        </div>
+
+        <div class="benefit-card">
+            Reward Points
+        </div>
+
+        <div class="benefit-card">
+            Verified Landlords
+        </div>
+
+    </div>
+
+</section>
+
+<div id="messageBox" class="message-box"></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
